@@ -1,6 +1,6 @@
 {
   "fonte": "Painel do Orcamento Federal - Novo PAC (SH26/CH185)",
-  "gerado_em": "2026-11-29T19:01:02+00:00",
+  "gerado_em": "2026-11-30T23:56:22+00:00",
   "tem_rap": true,
   "anos": {
     "2026": [
@@ -32,7 +32,7 @@
         "pago": 0.0,
         "credito_contido": 0.0,
         "rp_inscritos": 36011720.0,
-        "rp_pagos": 3214729.0
+        "rp_pagos": 3239208.0
       },
       {
         "acao": "00TY",
