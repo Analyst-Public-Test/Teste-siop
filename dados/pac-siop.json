@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T06:33:19+00:00",
+  "gerado_em": "2026-12-03T11:00:00+00:00",
   "fonte": "SIOP - Dados Abertos (SPARQL), Resultado Primario 3, UOs 41*",
   "anos": {
     "2024": {
@@ -313,7 +313,7 @@
           "acao_nome": "Evolução e Expansão dos Serviços de Radiodifusão",
           "dotacao_inicial": 41703207.0,
           "lei_mais_credito": 41703207.0,
-          "empenhado": 25909900.0,
+          "empenhado": 41695908.0,
           "liquidado": 0.0,
           "pago": 0.0
         },
@@ -382,7 +382,7 @@
           "po_codigo_completo": "41101230521AE00010002",
           "dotacao_inicial": 41703207.0,
           "lei_mais_credito": 41703207.0,
-          "empenhado": 25909900.0,
+          "empenhado": 41695908.0,
           "liquidado": 0.0,
           "pago": 0.0
         },
