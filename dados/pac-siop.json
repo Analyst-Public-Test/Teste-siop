@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T15:36:25+00:00",
+  "gerado_em": "2026-12-19T14:53:08+00:00",
   "fonte": "SIOP - Dados Abertos (SPARQL), Resultado Primario 3, UOs 41*",
   "anos": {
     "2024": {
@@ -301,7 +301,7 @@
           "acao": "00TY",
           "acao_nome": "Subvenção Econômica a Projetos de Expansão, de Uso e de Melhoria das Redes e dos Serviços de Telecomunicações (Lei nº 9.998, de 2000)",
           "dotacao_inicial": 30000000.0,
-          "lei_mais_credito": 30000000.0,
+          "lei_mais_credito": 12141595.0,
           "empenhado": 12141595.0,
           "liquidado": 0.0,
           "pago": 0.0
@@ -312,7 +312,7 @@
           "acao": "21AE",
           "acao_nome": "Evolução e Expansão dos Serviços de Radiodifusão",
           "dotacao_inicial": 41703207.0,
-          "lei_mais_credito": 41703207.0,
+          "lei_mais_credito": 41695908.0,
           "empenhado": 41695908.0,
           "liquidado": 0.0,
           "pago": 0.0
@@ -366,7 +366,7 @@
           "po": "0000",
           "po_codigo_completo": "41902230500TY00010000",
           "dotacao_inicial": 30000000.0,
-          "lei_mais_credito": 29646362.0,
+          "lei_mais_credito": 11787957.0,
           "empenhado": 11787957.0,
           "liquidado": 0.0,
           "pago": 0.0
@@ -381,7 +381,7 @@
           "po": "0002",
           "po_codigo_completo": "41101230521AE00010002",
           "dotacao_inicial": 41703207.0,
-          "lei_mais_credito": 41703207.0,
+          "lei_mais_credito": 41695908.0,
           "empenhado": 41695908.0,
           "liquidado": 0.0,
           "pago": 0.0
