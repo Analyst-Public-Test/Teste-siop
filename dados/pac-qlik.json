@@ -1,12 +1,12 @@
 {
   "fonte": "Painel do Orcamento Federal - Novo PAC (SH26/CH185)",
-  "gerado_em": "2026-12-18T16:38:16+00:00",
+  "gerado_em": "2026-12-21T20:04:57+00:00",
   "tem_rap": true,
   "anos": {
     "2026": [
       {
         "acao": "21AE",
-        "dotacao_atual": 41703207.0,
+        "dotacao_atual": 41695908.0,
         "empenhado": 41695908.0,
         "liquidado": 0.0,
         "pago": 0.0,
@@ -36,7 +36,7 @@
       },
       {
         "acao": "00TY",
-        "dotacao_atual": 30000000.0,
+        "dotacao_atual": 12141595.0,
         "empenhado": 12141595.0,
         "liquidado": 0.0,
         "pago": 0.0,
